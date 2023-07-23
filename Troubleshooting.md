@@ -1,6 +1,6 @@
 ## Unable to receive live web UI message updates
 
-If you are using a proxy server (for example Nginx or Apache) to access your Mailpit instance, then your proxy configuration must be adjusted to include the protocol `Upgrade` headers. Please refer to the [Nginx](https://www.nginx.com/blog/websocket-nginx/) & [Apache](https://httpd.apache.org/docs/2.4/mod/mod_proxy_wstunnel.html) documentation for details how to do this.
+If you are using a proxy server (for example Nginx or Apache) to access your Mailpit instance, then your proxy configuration must be adjusted to include the protocol `Upgrade` headers. Please refer to the [Nginx](https://www.nginx.com/blog/websocket-nginx/), [Apache](https://httpd.apache.org/docs/2.4/mod/mod_proxy_wstunnel.html) & [IIS](https://github.com/axllent/mailpit/issues/131#issuecomment-1641054844) documentation for details how to do this. 
 
 
 ## No browser notifications for new messages
