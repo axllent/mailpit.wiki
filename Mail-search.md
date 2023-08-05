@@ -14,5 +14,6 @@ Some examples include:
 - `is:unread` - with unread status
 - `has:attachment` - containing an attachment
 - `message-id:12345.678910.JavaMail.j2ee@localhost` - search by Message-ID
+- `tag:host-1` - messages tagged with `host-1`
 
 Searches can also be combined, for instance `to:john subject:payment` or `from:john is:unread -has:attachment`.
