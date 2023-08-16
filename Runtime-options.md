@@ -1,6 +1,5 @@
 Run `mailpit -h` to see a list of all flags and options. Below are the list of flags with their respective environment variables (eg: for Docker), and a description for each.
 
-
 | Environment                     | Command line                   | Default        | Description                                                                                                     |
 |---------------------------------|--------------------------------|----------------|-----------------------------------------------------------------------------------------------------------------|
 | `MP_DATA_FILE`                  | `--db-file`                    |                | A database filename to store persistent data. Default is a temporary file.                                      |
@@ -22,6 +21,7 @@ Run `mailpit -h` to see a list of all flags and options. Below are the list of f
 | `MP_SMTP_TLS_CERT`              | `--smtp-tls-cert`              |                | TLS certificate for SMTP STARTTLS - requires --smtp-tls-key ([see wiki](SMTP-with-STARTTLS-and-authentication)) |
 | `MP_SMTP_TLS_KEY`               | `--smtp-tls-key`               |                | TLS key for SMTP STARTTLS - requires --smtp-tls-cert ([see wiki](SMTP-with-STARTTLS-and-authentication))        |
 | `MP_SMTP_AUTH_ALLOW_INSECURE`   | `--smtp-auth-allow-insecure`   |                | Enable insecure PLAIN & LOGIN authentication                                                                    |
+| `MP_STRICT_RFC_HEADERS`         | `--smtp-strict-rfc-headers`    |                | Return SMTP error if message headers contain `<CR><CR><LF>`                                                     |
 | `MP_SMTP_RELAY_CONFIG`          | `--smtp-relay-config`          |                | SMTP configuration file to allow releasing messages ([see wiki](SMTP-relay))                                    |
 | `MP_SMTP_RELAY_ALL`             | `--smtp-relay-all`             |                | Relay all incoming messages via external SMTP server (caution! [see wiki](SMTP-relay))                          |
 | `MP_QUIET`                      | `--quiet`                      |                | Quiet logging (errors only)                                                                                     |
