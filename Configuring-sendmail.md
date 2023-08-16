@@ -22,7 +22,7 @@ If Mailpit is found on the same host as sendmail, you can symlink the Mailpit bi
 
 ### Use a system-installed sendmail binary
 
-You can use your default system `sendmail` binary to route directly to port `1025` (configurable) by calling `/usr/sbin/sendmail -S localhost:1025`. This may vary depending on which implementation of sendmail you are using, and whether it allows you to configure the port.
+You can use your default system `sendmail` binary to route directly to port `1025` (configurable) by calling `/usr/sbin/sendmail -S localhost:1025 -t`. This may vary depending on which implementation of sendmail you are using, and whether it allows you to configure the port.
 
 
 ### Compile Mailpit's sendmail implementation
