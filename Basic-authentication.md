@@ -1,4 +1,4 @@
-Basic authentication can be added to Mailpit by supplying it with a password file (eg: [Apache htpassword](https://httpd.apache.org/docs/current/programs/htpasswd.html)).
+Basic authentication can be added to Mailpit by supplying it with a password file (eg: [Apache htpassword](https://httpd.apache.org/docs/current/programs/htpasswd.html)), or provided via the `MP_UI_AUTH` environment variable (space-separated).
 
 Mailpit currently supports multiple users & passwords in a single password file, and the passwords in the following formats:
 
@@ -21,15 +21,18 @@ user1:$apr1$rja5hy8u$0DN2pENpLk1d4BqgPEho61
 user2:$apr1$asfohhn3$WXNtWWEnCMRFkI75J3exy1
 ```
 
+The environment variable equivalent would be `MP_UI_AUTH="user1:password1 user2:password2"`.
+
 The same password file can be used for both the web UI and SMTP. 
 
 Note that if your password file is blank then all access is blocked. If you modify your password file while Mailpit is running, then you will need to restart Mailpit.
 
 ## Adding basic authentication to web UI
 
-Start Mailpit using the `--ui-auth-file <path-to-file>`.
+Start Mailpit using the `--ui-auth-file <path-to-file>`, or export the `MP_UI_AUTH` environment variable with a space-separated list of your credentials.
 
 
 ## Adding SMTP authentication
 
-Start Mailpit using the `--smtp-auth-file <path-to-file>`.
+Start Mailpit using the `--smtp-auth-file <path-to-file>` , or export the `MP_SMTP_AUTH` environment variable with a space-separated list of your credentials.
+.
