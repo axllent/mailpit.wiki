@@ -36,4 +36,6 @@ To run Mailpit with STARTTLS SMTP authentication:
 mailpit --smtp-auth-file /path/to/password-file --smtp-tls-cert /path/to/cert.pem --smtp-tls-key /path/to/key.pem 
 ```
 
+Authentication credentials can also be provided via an environment variable, see [basic authentication](Basic-authentication) for details.
+
 For testing purposes, Mailpit also allows you to accept any username & password (or none) by using the `--smtp-auth-accept-any` flag. 
