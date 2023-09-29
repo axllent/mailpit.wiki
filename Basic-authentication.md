@@ -31,7 +31,7 @@ Note that if you modify your password file while Mailpit is running, then you wi
 Start Mailpit using the `--ui-auth-file <path-to-file>`
 
 
-### Adding basic authentication via environment
+### Setting basic authentication credentials via environment
 
 You can optionally export the `MP_UI_AUTH` environment variable with a space-separated list of your credentials, eg: `MP_UI_AUTH="user1:password1 user2:password2"`.
 
@@ -41,6 +41,6 @@ You can optionally export the `MP_UI_AUTH` environment variable with a space-sep
 Start Mailpit using the `--smtp-auth-file <path-to-file>`
 
 
-### Setting SMTP authentication via environment
+### Setting SMTP authentication credientials via environment
 
 You can export the `MP_SMTP_AUTH` environment variable with a space-separated list of your credentials, eg: `MP_UI_AUTH="user1:password1 user2:password2"`.
