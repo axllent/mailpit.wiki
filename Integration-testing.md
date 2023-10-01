@@ -1,6 +1,6 @@
 Depending on your requirements, frontend integration testing can be achieved via two methods:
 
-1. Pull data via the API (see API](API))
+1. Pull data via the API (see [API](API) documentation)
 2. Return a rendered HTML or text version of an API via the web UI
 
 To view either only the HTML or text versions of an email, append a `.html` or `.txt` to the URL generated via the frontend. This would typically be something like `http://localhost/view/b50f5a85-f0b6-4be7-8517-2c58d337b3b3.html` or `http://localhost/view/b50f5a85-f0b6-4be7-8517-2c58d337b3b3.txt`. The format is `<Mailpit URL>/view/<ID>.(html|txt)`.
