@@ -24,5 +24,7 @@
 | `MP_STRICT_RFC_HEADERS`         | `--smtp-strict-rfc-headers`    |                | Return SMTP error if message headers contain ``                                                                                |
 | `MP_SMTP_RELAY_CONFIG`          | `--smtp-relay-config`          |                | SMTP configuration file to allow releasing messages ([see wiki](SMTP-relay))                                                   |
 | `MP_SMTP_RELAY_ALL`             | `--smtp-relay-all`             |                | Relay all incoming messages via external SMTP server (caution! [see wiki](SMTP-relay))                                         |
+| `MP_WEBHOOK_URL`                | `--webhook-url`                |                | Send a webhook request for new messages ([see wiki](Webhook))                                                                  |
+| `MP_WEBHOOK_LIMIT`              | `--webhook-limit`              | 1              | Limit webhook requests per second                                                                                              |
 | `MP_QUIET`                      | `--quiet`                      |                | Quiet logging (errors only)                                                                                                    |
 | `MP_VERBOSE`                    | `--verbose`                    |                | Verbose logging                                                                                                                |
