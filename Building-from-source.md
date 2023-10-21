@@ -1,4 +1,4 @@
-Go (>= version 1.18) and npm are required to compile Mailpit from source.
+Go (>= version 1.20) and npm are required to compile Mailpit from source.
 
 ```
 git clone git@github.com:axllent/mailpit.git
